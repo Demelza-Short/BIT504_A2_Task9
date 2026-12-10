@@ -14,6 +14,8 @@ public class Main {
 
         // New feature added in second branch
         System.out.println("Thank you for visiting my GitHub project!");
+        // New feature added in first branch
+        System.out.println("Welcome to my GitHub project!");
 
     }
 }
