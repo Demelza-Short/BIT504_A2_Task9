@@ -12,6 +12,8 @@ public class Main {
         System.out.println("GitHub Version Control Demonstration");
         System.out.println("This is Me, Demelza Short, Learning Java and GitHub!");
 
+        // New feature added in second branch
+        System.out.println("Thank you for visiting my GitHub project!");
         // New feature added in first branch
         System.out.println("Welcome to my GitHub project!");
 
